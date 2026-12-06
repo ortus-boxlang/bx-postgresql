@@ -36,7 +36,7 @@ public class PostgreSQLDriverTest {
 		config.properties.put( "driver", "postgresql" );
 		config.properties.put( "database", "mydb" );
 
-		String expectedURL = "jdbc:postgresql://localhost:5430/mydb?";
+		String expectedURL = "jdbc:postgresql://localhost:5432/mydb?";
 		assertThat( driver.buildConnectionURL( config ) ).isEqualTo( expectedURL );
 	}
 

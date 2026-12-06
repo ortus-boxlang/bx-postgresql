@@ -9,6 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Documented that MatchBox runs this driver natively, with the same settings and defaults, in a new `MatchBox` readme section.
+
+### 🐛 Fixed
+
+- The default port was `5430`, a typo. PostgreSQL listens on `5432`, so a datasource with no `port` could not connect.
+
 ## [1.2.0] - 2025-11-26
 
 ### Added

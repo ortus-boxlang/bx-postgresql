@@ -256,6 +256,25 @@ function testProductQuery() {
 }
 ```
 
+## MatchBox
+
+MatchBox, the BoxLang native runtime, has a built-in PostgreSQL driver. You do not install this module there: a datasource with `driver: "postgresql"` just works.
+
+It reads the same datasource settings as this module (`host`, `port`, `database`, `username`, `password`, `maxConnections`), with the same defaults (host `localhost`, port `5432`) and the same errors (`The database property is required for the PostgreSQL JDBC Driver`). `custom` JDBC URL parameters are ignored, because MatchBox has no JDBC.
+
+```javascript
+// Application.bx, the same on BoxLang and MatchBox
+this.datasources[ "myDB" ] = {
+    "driver"  : "postgresql",
+    "host"    : "localhost",
+    "database": "mydb",
+    "username": "postgres",
+    "password": "secret"
+};
+```
+
+See the [MatchBox documentation](https://matchbox.ortusbooks.com) for `matchbox.toml` datasources and the BoxLang compatible cache (`JDBCStore`) that can use one.
+
 ## Development
 
 ### Prerequisites
