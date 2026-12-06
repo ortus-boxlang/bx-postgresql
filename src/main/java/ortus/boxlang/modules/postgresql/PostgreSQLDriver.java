@@ -35,7 +35,7 @@ import ortus.boxlang.runtime.types.Struct;
 public class PostgreSQLDriver extends GenericJDBCDriver {
 
 	protected static final String	DEFAULT_CLASSNAME			= "org.postgresql.Driver";
-	protected static final String	DEFAULT_PORT				= "5430";
+	protected static final String	DEFAULT_PORT				= "5432";
 	protected static final String	DEFAULT_HOST				= "localhost";
 	protected static final String	DEFAULT_DELIMITER			= "&";
 	protected static final IStruct	DEFAULT_HIKARI_PROPERTIES	= Struct.of();
